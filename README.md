@@ -1,16 +1,111 @@
-# React + Vite
+# NEON – Corporate Export & Import Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A professional and responsive corporate website designed for a global export and import business.
 
-Currently, two official plugins are available:
+Developed as part of the **Klanvision Frontend Web Development Internship**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+NEON is a corporate export and import website that presents global trade services, product sourcing solutions, logistics operations, and international business enquiry options through a modern and user-friendly interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The website is designed to provide businesses with a professional online presence.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## Key Features
+
+- Responsive corporate navigation bar
+- Global trade hero section
+- Comprehensive trade and logistics services
+- Global product portfolio
+- Procurement solutions
+- Documentation and compliance information
+- Customs and trade compliance
+- Quality assurance section
+- End-to-end logistics overview
+- Warehousing and distribution information
+- Global buyers and suppliers section
+- Business enquiry form
+- Corporate footer
+- Responsive layout for different screen sizes
+
+## Project Structure
+
+```text
+neon-corporate-website/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Bhargavi-kintali/neon-corporate-export-import-website.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd neon-corporate-export-import-website
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in the terminal.
+
+## Production Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## Form Functionality
+
+The business enquiry form includes client-side validation and a submission alert.
+
+**Note:** Backend integration is not currently implemented. Form submissions are not transmitted or stored.
+
+## Internship Information
+
+- Organization: Klanvision
+- Internship Role: Frontend Web Development Intern
+- Project: NEON – Corporate Export & Import Website
+- Duration: 10 Days
+
+## Author
+
+Developed as an internship project using React.js, JavaScript, HTML, and CSS.
